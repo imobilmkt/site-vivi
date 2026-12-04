@@ -162,5 +162,38 @@ window.LISTINGS = [
       pt: ['Residências de meio andar e andar inteiro', 'Vista panorâmica de Biscayne Bay', 'Cozinhas de chef com fogões profissionais', 'Banheiros principais com banheira livre em pedra veiada', 'Bar e lounge para moradores', 'Visitas privadas à sales gallery com hora marcada'],
       es: ['Residencias de medio piso y piso completo', 'Vistas panorámicas a Biscayne Bay', 'Cocinas de chef con estufas profesionales', 'Baños principales con bañera exenta en piedra veteada', 'Bar y lounge para residentes', 'Visitas privadas a la sales gallery con cita']
     }
+  },
+  {
+    id: 'atma-miami',
+    deal: 'sale', // sale | rent | sold — used by the search tabs
+    geo: [25.7620, -80.1892], // approximate — map pin
+    beds: '1–6',
+    name: 'ATMA Miami',
+    area: { en: 'Brickell', pt: 'Brickell', es: 'Brickell' },
+    setting: { en: 'Biscayne Bay views', pt: 'Vista para Biscayne Bay', es: 'Vista a Biscayne Bay' },
+    status: { en: 'Pre-construction', pt: 'Na planta', es: 'Preconstrucción' },
+    cover: 'hero',
+    images: ['hero', 'crown', 'arches', 'kitchen', 'bedroom', 'pool', 'tennis', 'sunset'],
+    stats: [
+      { v: '1,049 ft', l: { en: 'Tower height', pt: 'Altura da torre', es: 'Altura de la torre' } },
+      { v: '120,000', l: { en: 'Sq ft spa & wellness centre', pt: 'Sq ft de spa e bem-estar', es: 'Sq ft de spa y bienestar' } },
+      { v: '6', l: { en: 'Dining & entertainment venues', pt: 'Espaços de gastronomia e entretenimento', es: 'Espacios de gastronomía y entretenimiento' } },
+      { v: '1111', l: { en: 'Brickell Bay Drive', pt: 'Brickell Bay Drive', es: 'Brickell Bay Drive' } }
+    ],
+    summary: {
+      en: 'A 1,049-foot tower on Brickell Bay Drive by Aman Group, pairing branded residences with a wellness-led hotel and a private members’ club on Biscayne Bay.',
+      pt: 'Uma torre de 1.049 pés na Brickell Bay Drive, do Aman Group, reunindo residências assinadas, um hotel voltado para o bem-estar e um clube de membros privado à beira de Biscayne Bay.',
+      es: 'Una torre de 1.049 pies en Brickell Bay Drive, de Aman Group, que combina residencias de marca con un hotel centrado en el bienestar y un club de miembros privado junto a Biscayne Bay.'
+    },
+    body: {
+      en: 'Designed by SHoP Architects with interiors by Studio Paolo Ferrari, ATMA Miami rises from a landscaped podium where vertical planting and floor-to-ceiling glass merge the architecture with the bay. One- to five-bedroom residences and six-bedroom penthouses are complemented by a 120,000-square-foot spa and wellness centre, a comprehensive racquet club and direct access to an adjacent marina. Novak Djokovic, ATMA’s Global Partner, informs the recovery and performance programming throughout the building.',
+      pt: 'Projetado pela SHoP Architects, com interiores da Studio Paolo Ferrari, o ATMA Miami se ergue a partir de um pódio ajardinado, onde jardins verticais e vidros do piso ao teto unem a arquitetura à baía. Residências de um a cinco quartos e penthouses de seis quartos são complementadas por um spa e centro de bem-estar de 120.000 pés quadrados, um clube de raquete completo e acesso direto a uma marina adjacente. Novak Djokovic, parceiro global do ATMA, orienta a programação de recuperação e performance em todo o edifício.',
+      es: 'Diseñado por SHoP Architects, con interiores de Studio Paolo Ferrari, ATMA Miami se eleva desde un podio ajardinado donde la vegetación vertical y los vidrios de piso a techo funden la arquitectura con la bahía. Residencias de una a cinco habitaciones y penthouses de seis habitaciones se complementan con un spa y centro de bienestar de 120.000 pies cuadrados, un club de raqueta integral y acceso directo a una marina adyacente. Novak Djokovic, Socio Global de ATMA, inspira la programación de recuperación y rendimiento en todo el edificio.'
+    },
+    features: {
+      en: ['One- to five-bedroom residences and six-bedroom penthouses', 'Designed by SHoP Architects, interiors by Studio Paolo Ferrari', '120,000 sq ft spa and wellness centre', 'Racquet club and recovery programming informed by Novak Djokovic', 'Six dining and entertainment destinations, private members’ club', 'Direct access to an adjacent marina on Brickell Bay Drive'],
+      pt: ['Residências de um a cinco quartos e penthouses de seis quartos', 'Projeto da SHoP Architects, interiores da Studio Paolo Ferrari', 'Spa e centro de bem-estar de 120.000 sq ft', 'Clube de raquete e programação de recuperação orientada por Novak Djokovic', 'Seis destinos de gastronomia e entretenimento, clube de membros privado', 'Acesso direto a uma marina adjacente na Brickell Bay Drive'],
+      es: ['Residencias de una a cinco habitaciones y penthouses de seis habitaciones', 'Diseño de SHoP Architects, interiores de Studio Paolo Ferrari', 'Spa y centro de bienestar de 120.000 sq ft', 'Club de raqueta y programación de recuperación inspirada por Novak Djokovic', 'Seis destinos gastronómicos y de entretenimiento, club de miembros privado', 'Acceso directo a una marina adyacente en Brickell Bay Drive']
+    }
   }
 ];
