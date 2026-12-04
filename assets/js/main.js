@@ -130,6 +130,7 @@
     });
     renderResidence();
     renderSearch();
+    renderDevelopments();
   }
 
   $$('.lang button').forEach((b) => b.addEventListener('click', () => {
@@ -397,6 +398,33 @@
       </section>`;
     bindLightbox(l);
     observe();
+  }
+
+  /* ---------- New Developments (home page) ---------- */
+  function renderDevelopments() {
+    const root = $('#nd-grid');
+    if (!root) return;
+    const lead = LISTINGS[LISTINGS.length - 1];
+    const rest = LISTINGS.filter((l) => l !== lead).slice(0, 4);
+    root.innerHTML = `
+      <a class="card card--lead" href="residence.html?id=${lead.id}&lang=${lang}">
+        <figure class="card__img"><img src="${img(lead.id, lead.cover, true)}" alt="${lead.name}" loading="lazy" decoding="async"></figure>
+        <div class="card__body">
+          <p class="label">${lead.area[lang]} · ${lead.setting[lang]}</p>
+          <h3 class="card__name">${lead.name}</h3>
+          <p class="card__stats">${lead.status[lang]}</p>
+          <p>${lead.summary[lang]}</p>
+          <span class="link">${t('card.view')}</span>
+        </div>
+      </a>
+      ${rest.map((l) => `<a class="card" href="residence.html?id=${l.id}&lang=${lang}">
+        <figure class="card__img"><img src="${img(l.id, l.cover, true)}" alt="${l.name}" loading="lazy" decoding="async"></figure>
+        <div class="card__body">
+          <p class="label">${l.area[lang]}</p>
+          <h3 class="card__name">${l.name}</h3>
+          <p class="card__stats">${l.status[lang]}</p>
+        </div>
+      </a>`).join('')}`;
   }
 
   /* Wide, pair, pair, wide… never leaving a lone half-width image */

@@ -224,6 +224,8 @@ section { position: relative; }
 .card--lead { grid-column: 1 / -1; display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(28px, 4vw, 64px); align-items: end; }
 .card--lead .card__img { aspect-ratio: 16 / 10; }
 .card--lead .card__name { font-size: clamp(30px, 3.4vw, 48px); }
+.card--lead .card__body p { margin: 0 0 24px; color: var(--slate); }
+.nd-foot { margin: clamp(48px, 6vw, 80px) 0 0; text-align: center; }
 
 /* ---------- Sky band ---------- */
 .band { padding: clamp(88px, 11vw, 152px) 0; }
