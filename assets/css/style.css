@@ -255,8 +255,10 @@ section { position: relative; }
 /* ---------- About ---------- */
 .about { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(40px, 8vw, 140px); align-items: center; }
 .portrait { aspect-ratio: 3 / 4; display: grid; place-items: center; background: linear-gradient(180deg, var(--mist), var(--sky)); color: var(--off-white); }
-.portrait .mark { width: 34%; height: auto; color: var(--off-white); }
 .portrait-note { margin-top: 14px; }
+.portrait-duo { position: relative; }
+.portrait-accent { position: absolute; right: -9%; bottom: -8%; width: 48%; aspect-ratio: 4 / 2.6; object-fit: cover; border: 6px solid var(--cream); box-shadow: 0 20px 44px rgba(47, 58, 66, .2); }
+@media (max-width: 420px) { .portrait-accent { right: -4%; bottom: -6%; width: 52%; border-width: 4px; } }
 .about .role { font: 500 11px/1 var(--sans); letter-spacing: .32em; text-transform: uppercase; color: var(--slate); margin: 0 0 32px; }
 .about blockquote { margin: 0; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.36; max-width: 30ch; }
 

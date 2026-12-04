@@ -6,8 +6,8 @@ window.SITE = {
   linkedin: '',   // TODO: Viviane's LinkedIn URL
   instagram: '',  // TODO: Viviane's Instagram URL
   safetyWhatsapp: '18444283515', // Safety Products page — +1 (844) 428-3515
-  brokerage: '[Brokerage Name]',
-  license: 'FL License [#000000]'
+  brokerage: 'Current Capital Realty',
+  license: 'FL License CQ1026113'
 };
 
 window.I18N = {
